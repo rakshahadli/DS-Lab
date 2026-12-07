@@ -80,8 +80,4 @@ int main()
 }
 
 
-// --------------------------------------------------------------
 
-/*
-Write a program to check whether given graph is connected or not using DFS method.
-*/
